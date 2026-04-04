@@ -1,5 +1,13 @@
 # DFORM: Diffeomorphic vector field alignment network
 
+**Note: This repo is NOT actively maintained!**
+
+The DFORM method has been updated. Please refer to the repo [DFORM_stable](https://github.com/rq-Chen/DFORM_stable) for a more modern implementation of DFORM. The new method is described in:
+
+Chen, R., Vedovati, G., Braver, T., & Ching, S. (2025). Comparing Dynamical Models Through Diffeomorphic Vector Field Alignment (arXiv:2512.18566). arXiv. https://doi.org/10.48550/arXiv.2512.18566
+
+---
+
 This repository contains the implementation of DFORM, a neural network architecture to learn diffeomorphic transformations between two dynamical systems. The method is described in the paper:
 
 Chen, R., Vedovati, G., Braver, T., & Ching, S. (2024). DFORM: Diffeomorphic vector field alignment for assessing dynamics across learned models (No. arXiv:2402.09735). arXiv. http://arxiv.org/abs/2402.09735
